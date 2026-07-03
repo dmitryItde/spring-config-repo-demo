@@ -1,0 +1,23 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/postgres
+    username: postgres
+    password: postgres
+
+testValue: Default Profile Hello from GitHub
+
+---
+spring:
+  config:
+    activate:
+      on-profile: dev
+
+testValue: Dev Profile From GitHub
+
+---
+spring:
+  config:
+    activate:
+      on-profile: test
+
+testValue: Test Profile From GitHub
